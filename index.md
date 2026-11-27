@@ -6,12 +6,14 @@ title: Home
 
 
 ## About
-Hi! My name is Rizky Kusuma and I'm currently a sophomore at a senior high school in Indonesia. This year, I qualified for the Indonesian Physics Olympiad final round. And I hope to participate at the International Physics Olympiad (IPhO) and Asian Physics Olympiad (APhO) in the near future. 
+Hi! My name is Rizky Kusuma, I'm a high-school sophomore from Indonesia. This year, I qualified for the Indonesian Physics Olympiad final round. 
 
-I've been interested in Physics Olympiads for quite a while, so I created this page to share my journey.
+I created this page to share my journey in learning physics, at least for now it's physics olympiads.
+
+Aside from studying physics, I enjoy playing chess and learning how to code in my free time.
 
 ## Thoughts
-I will be sharing my thoughts and experiences here. 
+Below is a list of posts I've made. 
 
 - [A Brief Update](15Nov.md)
 - [Post OSN Reflection](newpost.md)
