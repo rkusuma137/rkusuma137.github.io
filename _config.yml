@@ -15,3 +15,7 @@ plugins:
 # Set the dark skin configuration
 minima:
   skin: dark
+
+# Set Header
+header_pages:
+  - about.md
