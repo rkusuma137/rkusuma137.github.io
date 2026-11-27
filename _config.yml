@@ -9,7 +9,7 @@ remote_theme: jekyll/minima
 # Enable the remote theme plugin
 plugins:
   - jekyll-remote-theme
-  - jekyll-feed
+
 
 # Set the dark skin configuration
 minima:
