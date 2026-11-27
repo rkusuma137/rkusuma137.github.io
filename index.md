@@ -13,7 +13,7 @@ I created this page to share my journey in learning physics, at least for now it
 Aside from studying physics, I enjoy playing chess and learning how to code in my free time.
 
 ## Thoughts
-Below is a list of posts I've made. 
+Below is a list of thoughts I've shared. 
 
 - [A Brief Update](15Nov.md)
 - [Post OSN Reflection](newpost.md)
