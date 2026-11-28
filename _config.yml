@@ -16,4 +16,6 @@ minima:
   skin: dark
   nav_pages:
     - index.md
+  hide_site_feed_link: true
+  
   
