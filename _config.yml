@@ -9,7 +9,6 @@ remote_theme: jekyll/minima
 # Enable the remote theme plugin
 plugins:
   - jekyll-remote-theme
-  - jekyll-feed
 
 
 # Set the dark skin configuration
@@ -17,4 +16,4 @@ minima:
   skin: dark
   nav_pages:
     - index.md
-  hide_site_feed_link: true
+  
