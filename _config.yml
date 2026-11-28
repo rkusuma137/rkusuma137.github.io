@@ -15,4 +15,5 @@ plugins:
 # Set the dark skin configuration
 minima:
   skin: dark
-  nav_pages: index.md
+  nav_pages: 
+    - index.md
