@@ -8,7 +8,7 @@ title: Home
 ## About
 Hi! My name is Rizky Kusuma, I'm a high-school sophomore from Indonesia. This year, I qualified for the Indonesian Physics Olympiad final round. 
 
-I created this page to share my journey in learning physics, at least for now it's physics olympiads.
+I created this page to share my journey in learning physics, my thoughts, and anything else in between.
 
 Aside from studying physics, I enjoy playing chess and learning how to code in my free time.
 
