@@ -17,5 +17,4 @@ minima:
   skin: dark
 
 # Set Header
-header_pages:
-  - index.md
+header_pages: []
