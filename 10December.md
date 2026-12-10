@@ -1,4 +1,7 @@
-# De-rusting protocol
+---
+title: My Personal Derusting Protocol
+---
+
 After what was essentially a month of no physics, it is obvious that my skills are rusted. And it shows. I did 12 problems, which I would've find as easy (>80%) in October, from the site physicscoach.ai and only got 30% solve rate. Absolutely terrible. 
 
 This taught me several lessons
