@@ -15,6 +15,7 @@ Aside from studying physics, I enjoy playing chess and learning how to code in m
 ## Thoughts
 Below is a list of thoughts I've shared. 
 
+- [A brief personal derusting protocol](10December.md)
 - [A short interview](15Nov.md)
 - [Post OSN Reflection](newpost.md)
 
