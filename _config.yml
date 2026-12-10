@@ -10,6 +10,9 @@ remote_theme: jekyll/minima
 plugins:
   - jekyll-remote-theme
 
+titles_from_headings:
+enabled: false
+
 
 # Set the dark skin configuration
 minima:
