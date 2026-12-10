@@ -1,5 +1,7 @@
-
-### An Interview
+---
+title: Interview with a National Physics Medalist
+---
+### Introduction
 Today is November 15th and I just did an interview with Rachel, an OSN medalist where she placed #19/60 at this year's Physics OSN and won bronze. I’m able to find some of the followings
 - She tends to spend more time reading theory and re-deriving expressions from scratch rather than solving a large quantity of problems. Though, it’s still important to consider that she has solved around 800-1200 problems and had spent between 500-800 hours (both are rough estimations, so take that with a grain of salt), which she later affirm that it’s “less than typical” of the other medalists.
 - Her self auditing phase can be categorized into two groups (1) during practice, (2) during exam. In the first case, she’d push through her draft and compare the final answer to the key. While in the second case, she’d stop when she notices something “weird” and then trace back its source.
